@@ -1,0 +1,11 @@
+{"timestamp":"2025-12-05T08:29:09.416353Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2025-12-05T08:29:09.417597Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/banking_etl_dag.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-12-05T08:29:09.553251Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:29:09.554467Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:29:09.555609Z","level":"info","event":"Current task name:validate_output","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:29:09.556783Z","level":"info","event":"Dag name:banking_etl_dag","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:29:09.618416Z","level":"info","event":"Validation passed → fact_transaction berisi 100 baris.","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:29:09.624099Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":215}
+{"timestamp":"2025-12-05T08:29:09.646958Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:29:09.647517Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:29:09.648193Z","level":"info","event":"Task operator:<Task(PythonOperator): validate_output>","logger":"task.stdout"}

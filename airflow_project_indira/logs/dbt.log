@@ -1,0 +1,40 @@
+[0m13:45:04.472980 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F7713D3B50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F7735E3040>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F773629E50>]}
+
+
+============================== 13:45:04.492890 | 58eea7ab-57a0-400c-983a-d272b5d4f200 ==============================
+[0m13:45:04.492890 [info ] [MainThread]: Running with dbt=1.10.15
+[0m13:45:04.492890 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'profiles_dir': 'C:\\Users\\LENOVO\\.dbt', 'log_format': 'default', 'printer_width': '80', 'use_experimental_parser': 'False', 'write_json': 'True', 'invocation_command': 'dbt debug', 'log_cache_events': 'False', 'introspect': 'True', 'indirect_selection': 'eager', 'quiet': 'False', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'target_path': 'None', 'debug': 'False', 'log_path': 'logs', 'partial_parse': 'True', 'warn_error': 'None', 'no_print': 'None', 'version_check': 'True', 'empty': 'None', 'cache_selected_only': 'False', 'use_colors': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])'}
+[0m13:45:04.589695 [info ] [MainThread]: dbt version: 1.10.15
+[0m13:45:04.589695 [info ] [MainThread]: python version: 3.9.12
+[0m13:45:04.592719 [info ] [MainThread]: python path: C:\Users\LENOVO\AppData\Local\Programs\Python\Python39\python.exe
+[0m13:45:04.592719 [info ] [MainThread]: os info: Windows-10-10.0.19045-SP0
+[0m13:45:05.385123 [info ] [MainThread]: Using profiles dir at C:\Users\LENOVO\.dbt
+[0m13:45:05.396192 [info ] [MainThread]: Using profiles.yml file at C:\Users\LENOVO\.dbt\profiles.yml
+[0m13:45:05.398428 [info ] [MainThread]: Using dbt_project.yml file at D:\PELATIHAN\airflow_project_indira\dbt_project.yml
+[0m13:45:05.404817 [error] [MainThread]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m13:45:05.410151 [debug] [MainThread]: Command `dbt debug` failed at 13:45:05.409154 after 1.15 seconds
+[0m13:45:05.411155 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F7713D3B50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F7735E3040>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F7735C5370>]}
+[0m13:45:05.412155 [debug] [MainThread]: Flushing usage events
+[0m13:45:06.668272 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:48:01.291883 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002640D217AC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002640E620940>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002640F460DC0>]}
+
+
+============================== 13:48:01.330505 | 30a2b82c-f28b-4288-9e30-34688933b81c ==============================
+[0m13:48:01.330505 [info ] [MainThread]: Running with dbt=1.10.15
+[0m13:48:01.345506 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'profiles_dir': 'C:\\Users\\LENOVO\\.dbt', 'log_format': 'default', 'printer_width': '80', 'use_experimental_parser': 'False', 'write_json': 'True', 'log_cache_events': 'False', 'invocation_command': 'dbt debug', 'introspect': 'True', 'indirect_selection': 'eager', 'quiet': 'False', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'target_path': 'None', 'debug': 'False', 'log_path': 'logs', 'partial_parse': 'True', 'warn_error': 'None', 'no_print': 'None', 'version_check': 'True', 'empty': 'None', 'use_colors': 'True', 'cache_selected_only': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])'}
+[0m13:48:01.593425 [info ] [MainThread]: dbt version: 1.10.15
+[0m13:48:01.601417 [info ] [MainThread]: python version: 3.9.12
+[0m13:48:01.616416 [info ] [MainThread]: python path: C:\Users\LENOVO\AppData\Local\Programs\Python\Python39\python.exe
+[0m13:48:01.631410 [info ] [MainThread]: os info: Windows-10-10.0.19045-SP0
+[0m13:48:03.240946 [info ] [MainThread]: Using profiles dir at C:\Users\LENOVO\.dbt
+[0m13:48:03.254587 [info ] [MainThread]: Using profiles.yml file at C:\Users\LENOVO\.dbt\profiles.yml
+[0m13:48:03.266203 [info ] [MainThread]: Using dbt_project.yml file at D:\PELATIHAN\airflow_project_indira\dbt_project.yml
+[0m13:48:03.277197 [error] [MainThread]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m13:48:03.301452 [debug] [MainThread]: Command `dbt debug` failed at 13:48:03.297466 after 3.62 seconds
+[0m13:48:03.306447 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002640D217AC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002640EC8A970>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002640F5A0F40>]}
+[0m13:48:03.324452 [debug] [MainThread]: Flushing usage events
+[0m13:48:04.672349 [debug] [MainThread]: An error was encountered while trying to flush usage events

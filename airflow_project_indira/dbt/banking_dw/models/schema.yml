@@ -1,0 +1,67 @@
+version: 2
+
+models:
+  # ===============================
+  # dim_customer
+  # ===============================
+  - name: dim_customer
+    description: "Dimensi customer berisi informasi profil nasabah."
+    columns:
+      - name: customer_id
+        description: "ID unik customer dari sistem operasional"
+        tests:
+          - unique
+          - not_null
+      - name: first_name
+        description: "Nama depan customer"
+        tests:
+          - not_null
+      - name: last_name
+        description: "Nama belakang customer"
+        tests:
+          - not_null
+      - name: date_of_birth
+        description: "Tanggal lahir customer"
+      - name: gender
+        description: "Jenis kelamin"
+      - name: email
+        description: "Email customer"
+      - name: phone
+        description: "Nomor telepon customer"
+      - name: income_level
+        description: "Tingkat pendapatan customer"
+      - name: registration_date
+        description: "Tanggal registrasi customer"
+
+  # ===============================
+  # fact_transaction
+  # ===============================
+  - name: fact_transaction
+    description: "Fact table berisi data transaksi per akun."
+    columns:
+      - name: transaction_key
+        description: "Surrogate key untuk transaksi"
+        tests:
+          - unique
+          - not_null
+      - name: transaction_id
+        description: "ID transaksi asli"
+        tests:
+          - unique
+          - not_null
+      - name: account_id
+        description: "ID akun terkait transaksi"
+        tests:
+          - not_null
+      - name: transaction_date
+        description: "Tanggal transaksi"
+        tests:
+          - not_null
+      - name: transaction_time
+        description: "Waktu transaksi"
+        tests:
+          - not_null
+      - name: amount
+        description: "Nominal transaksi"
+        tests:
+          - not_null

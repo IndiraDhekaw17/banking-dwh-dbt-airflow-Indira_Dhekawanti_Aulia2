@@ -1,0 +1,14 @@
+{"timestamp":"2025-12-05T08:24:06.370067Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2025-12-05T08:24:06.372628Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/banking_etl_dag.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-12-05T08:24:06.416886Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:06.417449Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:06.418301Z","level":"info","event":"Current task name:save_raw_csv","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:06.418806Z","level":"info","event":"Dag name:banking_etl_dag","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:06.424037Z","level":"info","event":"================================================================================","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:06.424611Z","level":"info","event":"TASK 2 – SAVE RAW CSV","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:06.424991Z","level":"info","event":"================================================================================","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:06.458934Z","level":"info","event":"✓ Saved 100 rows to → /opt/airflow/data/raw/transactions_raw.csv","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:06.459429Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":215}
+{"timestamp":"2025-12-05T08:24:06.481736Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:06.482149Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:06.488666Z","level":"info","event":"Task operator:<Task(PythonOperator): save_raw_csv>","logger":"task.stdout"}

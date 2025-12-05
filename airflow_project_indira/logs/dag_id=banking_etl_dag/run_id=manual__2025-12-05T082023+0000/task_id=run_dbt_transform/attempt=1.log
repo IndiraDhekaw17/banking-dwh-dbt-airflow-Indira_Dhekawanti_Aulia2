@@ -1,0 +1,47 @@
+{"timestamp":"2025-12-05T08:24:07.626996Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2025-12-05T08:24:07.628347Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/banking_etl_dag.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-12-05T08:24:07.675448Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:07.680204Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:07.681223Z","level":"info","event":"Current task name:run_dbt_transform","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:07.681595Z","level":"info","event":"Dag name:banking_etl_dag","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:07.681878Z","level":"info","event":"================================================================================","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:07.682109Z","level":"info","event":"TASK 3 – RUN DBT TRANSFORM","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:07.682364Z","level":"info","event":"================================================================================","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:20.584250Z","level":"info","event":"STDOUT:","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:20.587614Z","level":"info","event":" \u001b[0m08:24:12  Running with dbt=1.10.15","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:20.588248Z","level":"info","event":"\u001b[0m08:24:13  Registered adapter: duckdb=1.9.4","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:20.588846Z","level":"info","event":"\u001b[0m08:24:13  Unable to do partial parsing because a project config has changed","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:20.589283Z","level":"info","event":"\u001b[0m08:24:16  Found 8 models, 3 seeds, 18 data tests, 3 sources, 454 macros","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:20.589618Z","level":"info","event":"\u001b[0m08:24:16","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:20.589883Z","level":"info","event":"\u001b[0m08:24:16  Concurrency: 4 threads (target='dev')","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:20.590143Z","level":"info","event":"\u001b[0m08:24:16","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:20.590450Z","level":"info","event":"\u001b[0m08:24:16  1 of 8 START sql table model main.my_first_dbt_model ........................... [RUN]","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:20.590746Z","level":"info","event":"\u001b[0m08:24:16  2 of 8 START sql view model main.stg_accounts .................................. [RUN]","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:20.591004Z","level":"info","event":"\u001b[0m08:24:16  3 of 8 START sql view model main.stg_customers ................................. [RUN]","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:20.591260Z","level":"info","event":"\u001b[0m08:24:16  4 of 8 START sql view model main.stg_transactions .............................. [RUN]","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:20.591533Z","level":"info","event":"\u001b[0m08:24:17  3 of 8 OK created sql view model main.stg_customers ............................ [\u001b[32mOK\u001b[0m in 0.45s]","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:20.591854Z","level":"info","event":"\u001b[0m08:24:17  2 of 8 OK created sql view model main.stg_accounts ............................. [\u001b[32mOK\u001b[0m in 0.48s]","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:20.592191Z","level":"info","event":"\u001b[0m08:24:17  4 of 8 OK created sql view model main.stg_transactions ......................... [\u001b[32mOK\u001b[0m in 0.49s]","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:20.592490Z","level":"info","event":"\u001b[0m08:24:17  5 of 8 START sql view model main.dim_customer .................................. [RUN]","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:20.592826Z","level":"info","event":"\u001b[0m08:24:17  6 of 8 START sql view model main.fact_transaction .............................. [RUN]","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:20.593073Z","level":"info","event":"\u001b[0m08:24:17  7 of 8 START sql view model main.int_daily_balance ............................. [RUN]","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:20.593394Z","level":"info","event":"\u001b[0m08:24:17  1 of 8 OK created sql table model main.my_first_dbt_model ...................... [\u001b[32mOK\u001b[0m in 0.51s]","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:20.593944Z","level":"info","event":"\u001b[0m08:24:17  8 of 8 START sql view model main.my_second_dbt_model ........................... [RUN]","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:20.594405Z","level":"info","event":"\u001b[0m08:24:17  8 of 8 OK created sql view model main.my_second_dbt_model ...................... [\u001b[32mOK\u001b[0m in 0.29s]","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:20.594771Z","level":"info","event":"\u001b[0m08:24:17  7 of 8 OK created sql view model main.int_daily_balance ........................ [\u001b[32mOK\u001b[0m in 0.34s]","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:20.595098Z","level":"info","event":"\u001b[0m08:24:17  6 of 8 OK created sql view model main.fact_transaction ......................... [\u001b[32mOK\u001b[0m in 0.35s]","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:20.595438Z","level":"info","event":"\u001b[0m08:24:17  5 of 8 OK created sql view model main.dim_customer ............................. [\u001b[32mOK\u001b[0m in 0.51s]","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:20.595730Z","level":"info","event":"\u001b[0m08:24:17","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:20.595986Z","level":"info","event":"\u001b[0m08:24:17  Finished running 1 table model, 7 view models in 0 hours 0 minutes and 1.31 seconds (1.31s).","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:20.596232Z","level":"info","event":"\u001b[0m08:24:18","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:20.596509Z","level":"info","event":"\u001b[0m08:24:18  \u001b[32mCompleted successfully\u001b[0m","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:20.596845Z","level":"info","event":"\u001b[0m08:24:18","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:20.597198Z","level":"info","event":"\u001b[0m08:24:18  Done. PASS=8 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=8","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:20.597545Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:20.597788Z","level":"info","event":"STDERR:","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:20.598075Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:20.598385Z","level":"info","event":"✓ DBT Transform completed","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:20.584835Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":215}
+{"timestamp":"2025-12-05T08:24:20.623462Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:20.624759Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2025-12-05T08:24:20.625506Z","level":"info","event":"Task operator:<Task(PythonOperator): run_dbt_transform>","logger":"task.stdout"}
